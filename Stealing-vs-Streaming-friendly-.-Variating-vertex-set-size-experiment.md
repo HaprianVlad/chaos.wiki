@@ -11,7 +11,7 @@ Because the size of memory allocated for the in memory buffers is rather small, 
 
 ## **Experiment 2**
 We change the graph to RMAT-28 (4 times smaller than the graph from experiment one) and we also increase the memory size allocated for the buffers to 8GB. By the same deduction as before the maximum size of a partition will be 256 MB.
-Results: 256MB (8 partitions)
+Results: 256MB (8 partitions) - 889 seconds
 128MB (16 partitions)
 64MB (32 partitions)
 32MB (64 partitions)
