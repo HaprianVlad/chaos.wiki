@@ -1,0 +1,1 @@
+This section explores the effect of changing the vertex set size when work stealing is not enabled. 
