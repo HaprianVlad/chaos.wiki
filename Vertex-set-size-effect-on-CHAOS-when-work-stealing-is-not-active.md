@@ -1,1 +1,2 @@
 This section explores the effect of changing the vertex set size when work stealing is not enabled. 
+We run BFS on a graph RMAT-28 (maximum size of a partition will be 256MB). The memory size allocated for the buffers is 8GB. 
