@@ -1,2 +1,3 @@
 This section explores the effect of changing the vertex set size when work stealing is not enabled. 
-We run BFS on a graph RMAT-28 (maximum size of a partition will be 256MB). The memory size allocated for the buffers is 8GB. 
+
+1. We run BFS on a graph RMAT-28 (maximum size of a partition will be 256MB). The memory size allocated for the buffers is 8GB. This time smaller partitions are more advantageous when writing updates, because the updates can be kept in memory and streamed to the disk only once at the end of the scatter phase. Big partitions take more advantage of date sequentiality when reading the edge set.
