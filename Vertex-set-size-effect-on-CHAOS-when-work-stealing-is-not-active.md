@@ -3,8 +3,8 @@ This section explores the effect of changing the vertex set size when work steal
 ### Experiment
 We use a graph RMAT-28 (maximum size of a partition will be 256MB). For partitions of size 512MB and 1024MB we use RMAT-29 and RMAT-30. The memory size allocated for the buffers is 8GB per node and our cluster has 8 nodes. Results of this experiment can be found on the following link:
 
-https://github.com/HaprianVlad/chaos/blob/trials/results/variatingVertexSetNoWorkStealing.jpg (image)
-https://github.com/HaprianVlad/chaos/blob/trials/results/resultsNoWorkStealing.ods (detailed file)
+* https://github.com/HaprianVlad/chaos/blob/trials/results/variatingVertexSetNoWorkStealing.jpg (image)
+* https://github.com/HaprianVlad/chaos/blob/trials/results/resultsNoWorkStealing.ods (detailed file)
 
 ### Observations
 The experiment confirms our intuition that, in the absence of work stealing, smaller partitions provide better running time: the 3 advantages listed in the beginning compensate the multiple swaps between partitions translated in disk waiting time.
