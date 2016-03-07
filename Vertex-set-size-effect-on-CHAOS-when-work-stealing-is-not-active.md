@@ -12,6 +12,6 @@ The experiment confirms our intuition that, in the absence of work stealing, sma
 As Pagerank generates updates at each node, smaller partitions should make more difference in this case because we have to deal with a bigger number of updates (caching them would help more than in the case of BFS). This intuition is confirmed by the slightly accentuated slope for Pagerank running time compared to the BFS case.
 
 On the other hand to small partitions make us creating too many swaps and loose the sequentiality of the data. The following image confirms this hypothesis:
-* https://github.com/HaprianVlad/chaos/blob/trials/trials/results/variatingVertexSetNoWorkStealingPR.jpg(image)
+* https://github.com/HaprianVlad/chaos/blob/trials/trials/results/variatingVertexSetNoWorkStealingPR.jpg (image)
 
 
