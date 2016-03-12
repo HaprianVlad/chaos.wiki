@@ -6,8 +6,8 @@ The goal of this experiment is to monitor the running time of CHAOS depending on
 We use a cluster of 8 machines, each having 128GB RAM. We block 118GB of RAM and we use the remaining RAM for store the vertices of each partition (2 GB) and the rest of 8GB for buffers.  
 
 We generated a graph RMAT-28, which has 2^28 nodes and 2^32 edges. The total size of the vertex set is  2^28 * 8 = 2 GB. Because the vertex set of each partition has the same size, the maximum size of a partition is 256 MB. We run two algorithms: BFS and Pagerank for partition sizes in the set: 4, 8, 16, 32, 64, 128, 256 MB. The partitions of size 512MB/1024MB and generated with a graph RMAT-29/RMAT-30 and the final running time is divided by 2/4. The results for this experiment are on the following link:
-* https://github.com/HaprianVlad/chaos/blob/trials/trials/results/variatingVertexSetWorkStealing.jpg (image)
-* https://github.com/HaprianVlad/chaos/blob/trials/trials/results/resultsWorkStealing.ods (full data table)
+* https://github.com/HaprianVlad/chaos/blob/trials/trials/results/workStealingON/variatingVertexSetWorkStealingON.jpg (image)
+* https://github.com/HaprianVlad/chaos/blob/trials/trials/results/workStealingON/resultsWorkStealingON.ods (full data table)
 
 ## **Observations**
 
