@@ -9,5 +9,5 @@ We use a graph RMAT-28 (maximum size of a partition will be 256MB). For partitio
 * https://github.com/HaprianVlad/chaos/blob/trials/trials/results/workStealingOFF/resultsWorkStealingOFF.ods (detailed file)
 
 ### Observations
-The experiment confirms our intuition that, in the absence of work stealing, smaller partitions provide better load balancing (image 1): we can notice that the barrier waiting time increases with the size of the vertex set. Still the sequentiality property when accessing the storage plays a key role. When taking a look at running times we notice that the value set by the autotuner 256MB is the optimal one (image 2 and 3). Smaller partitions pay a higher running time in both algorithms due to the lack of sequentiality.
+The experiment confirms our intuition that, in the absence of work stealing, smaller partitions provide better load balancing (image 1): we can notice that the barrier waiting time increases with the size of the vertex set. Still the sequentiality property when accessing the storage plays a key role. When taking a look at running times we notice that the value set by the autotuner 256MB is the optimal one (image 2 and 3). Smaller partitions have a higher running time in both algorithms due to the lack of sequentiality.
 
