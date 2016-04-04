@@ -25,7 +25,7 @@ For RMAT28, 8 partitions: 1129s / 835s(old partitions work stealing off/on), 112
 
 ### OBSERVATIONS
 1)
-The new partitioning mode provides better running time than the old partitioning mode when work stealing is off. This gives us strong evidence that we achieve a better load balancing with the new partitions and that the new partition search does not represent an overhead. 
+The new partitioning mode provides better running time than the old partitioning mode when work stealing is off. This gives us strong evidence that we achieve a better load balancing with the new partitions.
 
 2)
 Notice that for the new partitioning mode we can not always obtain the same minimum number of partitions as in the old partitioning mode. In order to see that assume the following very simple example: a graph in which the old partitioning mode generates 8 partitions, all the vertex sets will take all the RAM on each machine and the edge sets have not the same size. Thus in order to obtain the same edge sets we need to move edges from one partition to another but this will make the vertex set of at least one partition to overflow the RAM. Thus more partitions need to be created in order to be able to have partitions of new type. 
