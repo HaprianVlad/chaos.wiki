@@ -13,15 +13,15 @@ We run BFS on RMAT-24 with 8 new/old partitions. New partitions time : 31s. Old 
 
 1) BFS
 
-For RMAT28, 32 partitions: 1182s/942s(old partitions work stealing off/on), 998s (new partitions work stealing off)
+For RMAT28, 32 partitions: 1182s / 942s (old partitions work stealing off/on), 998s (new partitions work stealing off)
 
-For RMAT28, 8 partitions: 1169s/936s(old partitions work stealing off/on), 999s (new partitions work stealing off)
+For RMAT28, 8 partitions: 1169s / 936s(old partitions work stealing off/on), 999s (new partitions work stealing off)
 
 2) PAGE-RANK
 
-For RMAT28, 32 partitions: 1202s/928s(old partitions work stealing off/on), xxxs (new partitions work stealing off)
+For RMAT28, 32 partitions: 1202s / 928s(old partitions work stealing off/on), xxxs (new partitions work stealing off)
 
-For RMAT28, 8 partitions: 1129s/835s(old partitions work stealing off/on), yyys (new partitions work stealing off)
+For RMAT28, 8 partitions: 1129s / 835s(old partitions work stealing off/on), yyys (new partitions work stealing off)
 
 
 ### OBSERVATIONS
