@@ -9,9 +9,11 @@ Based on a precomputed out_degree file done with CHAOS running the old partition
 ### EXPERIMENTS
 0) Small graph
 We run BFS on RMAT-24 with 8 new/old partitions. New partitions time : 31s. Old partitions: 40s(no work stealing), 28s (work stealing). We could say that the partition search does not represent an overhead, at leas for small graphs like this one.
+
 1) BFS
 For RMAT28, 32 partitions: 1182s/942s(old partitions work stealing off/on), 998s (new partitions)
 For RMAT28, 8 partitions: 1169s/936s(old partitions work stealing off/on), 999s (new partitions)
+
 2) PAGE-RANK
 
 
