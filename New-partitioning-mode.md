@@ -10,17 +10,17 @@ Based on a precomputed out_degree file done with CHAOS running the old partition
 
 **1) BFS**
 
-For RMAT24, 8 partitions: 40s / 28s (old partitions work stealing off/on), 31s (new partitions work stealing off)
+For RMAT24, 8 partitions: 40s / 28s (old partitions work stealing off/on), 31s (new partitions work stealing off, linear search)
 
-For RMAT28, 32 partitions: 1182s / 942s (old partitions work stealing off/on), 998s (new partitions work stealing off)
+For RMAT28, 32 partitions: 1182s / 942s (old partitions work stealing off/on), 998s (new partitions work stealing off, linear search)
 
-For RMAT28, 8 partitions: 1169s / 936s(old partitions work stealing off/on), 999s (new partitions work stealing off)
+For RMAT28, 8 partitions: 1169s / 936s(old partitions work stealing off/on), 999s (new partitions work stealing off, linear search)
 
 **2) PAGE-RANK**
 
-For RMAT28, 32 partitions: 1202s / 928s(old partitions work stealing off/on), 982s (new partitions work stealing off)
+For RMAT28, 32 partitions: 1202s / 928s(old partitions work stealing off/on), 982s (new partitions work stealing off, linear search)
 
-For RMAT28, 8 partitions: 1129s / 835s(old partitions work stealing off/on), 1127s (new partitions work stealing off)
+For RMAT28, 8 partitions: 1129s / 835s(old partitions work stealing off/on), 1127s (new partitions work stealing off, linear search)
 
 
 ### OBSERVATIONS
