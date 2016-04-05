@@ -10,7 +10,7 @@ Based on a precomputed out_degree file done with CHAOS running the old partition
 
 **1) BFS**
 
-For RMAT24, 8 partitions: 40s / 28s (old partitions work stealing off/on), 31s (new partitions work stealing off, linear search)
+For RMAT24, 8 partitions: 40s / 28s (old partitions work stealing off/on), 31s (new partitions work stealing off, linear search), 30.5s (new partitions work stealing off, binary search)
 
 For RMAT28, 32 partitions: 1182s / 942s (old partitions work stealing off/on), 998s (new partitions work stealing off, linear search)
 
