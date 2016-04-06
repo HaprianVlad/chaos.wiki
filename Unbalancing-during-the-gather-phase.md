@@ -1,6 +1,12 @@
 In order to confirm our intuitions we do the following experiments:
 
-1. Run pagerank on an undirected graph. This should produce the same number of updates for each partition. Because partitions have same number of edges the unbalancing phenomenon (big barrier times) should disappear.
+1. Run pagerank on an undirected graph. This should produce the same number of updates for each partition. Because partitions have same number of edges the unbalancing phenomenon (big barrier times) should disappear. 
+
+Average barrier time: 95.76s (pagerank directed), 100 s (pagerank undirected). ( This is not really what we expect...)
+
+Notice that running time are not important here as the 2 graphs have different number of edges, but we indeed observe that the time taken by the undirected version is 2 times higher which is as expected.
+
+
 
 2. We mesure the scatter gather time and barrier time and compare with the old version of CHAOS. We expect to see an increase of barrier time for the gather phase in the new version and a decrease in the scatter phase (as the new partitioning mode implies balanced partitions during scatter).
 
