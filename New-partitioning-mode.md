@@ -24,6 +24,9 @@ For RMAT28, 16 partitions: 1202s / 882s(old partitions work stealing off/on), 94
 
 For RMAT28, 8 partitions: 1129s / 835s(old partitions work stealing off/on), 1127s (new partitions work stealing off, linear search),  1085s (new partitions work stealing off, binary search), 1096s (new partitions work stealing off, binary search, balanced partitions)
 
+For RMAT28, 8 partitions (1 thread): xxx s(old partitions work stealing on), yyy s (new partitions work stealing off, binary search)
+
+
 
 ### OBSERVATIONS
 1)
