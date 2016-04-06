@@ -1,1 +1,0 @@
-We suspect that the main reason for unbalancing and big barrier time is the unbalanced number of updates that we have during the gather phase. The one thread experiment didn't improve the barrier time so this is strong evidence that the supposed unbalancing between partitions is not the cause of high barrier times.
