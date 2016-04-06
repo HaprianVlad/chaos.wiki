@@ -47,4 +47,4 @@ In order to confirm our intuitions we do the following experiments:
 
 2. We mesure the scatter gather time and barrier time and compare with the old version of CHAOS. We expect to see an increase of barrier time for the gather phase in the new version and a decrease in the scatter phase (as the new partitioning mode implies balanced partitions during scatter).
 
-3. We activate the work stealing during gather phase.
+3. We activate the work stealing during gather phase (if too difficult to implement we might take in account using old partitions during gather with work stealing on) 
