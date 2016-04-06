@@ -34,3 +34,5 @@ Notice that for the new partitioning mode we can not always obtain the same mini
 
 3) 
 Previous experiments with the old partitioning scheme showed that the optimal value for the number of partitions was : the smallest multiple of number of machines such that the vertices of each partition fit in memory. Notice that with the new partitions it seems that having 32 instead 8 partitions provides a better running time.
+
+4) Balancing partitions between multiple threads on a single machine does not help. More than that it introduces an overhead due to the binary search for the partition
