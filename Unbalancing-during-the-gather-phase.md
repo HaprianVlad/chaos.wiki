@@ -8,10 +8,13 @@ Average barrier time: 450s(pagerank directed old partitions), 95.76s (pagerank d
 Notice that running time are not important here as the 2 graphs have different number of edges, but we indeed observe that the time taken by the undirected version is 2 times higher which is as expected.
 
 **2.**
-We mesure the scatter gather time and barrier time and compare with the old version of CHAOS by running pagerank on rmat28 with 8 partitions. We expect to see an increase of barrier time for the gather phase in the new version and a decrease in the scatter phase (as the new partitioning mode implies balanced partitions during scatter).
+We mesure the scatter gather time and barrier time and compare with the old version of CHAOS (work stealing off) by running pagerank on rmat28 with 8 partitions.
 
-Results: 634.8s/(scatter time new/old), 351.7s/(gather time new/old), 49.27s/(scatter barrier time new/old), 7.03s/(gather barrier time new/old), 2s/(init barrier time new/old), 0.1s/(shut_down barrier time new/old), 36.75s/(other barrier time new/old)
+Results: 634.8s / 759s (scatter time new/old), 351.7s / 241s  (gather time new/old), 49.27s / 380s (scatter barrier time new/old), 7.03s / 67s (gather barrier time new/old), 2s / 2s (init barrier time new/old), 0.1s / 0.1s(shut_down barrier time new/old), 36.75s / 2s (other barrier time new/old).
 
+We observe a decrease of the barrier time for the new partitioning mode. This suggests that the new partitioning scheme achieves better load balance. Still we have big barrier times for the scatter phase. 
+
+We expect to see an increase of barrier time for the gather phase in the new version and a decrease in the scatter phase (as the new partitioning mode implies balanced partitions during scatter).
 
 
 **3.**
