@@ -16,3 +16,9 @@ Results: 634.8s/(scatter time new/old), 351.7s/(gather time new/old), 49.27s/(sc
 
 **3.**
 We activate the work stealing during gather phase (if too difficult to implement we might take in account using old partitions during gather with work stealing on) 
+
+Questions:
+
+1. Why first gather and then scatter?
+
+2. what could be the impact of vertex stripping?
