@@ -10,7 +10,7 @@ Notice that running time are not important here as the 2 graphs have different n
 **2.**
 We mesure the scatter gather time and barrier time and compare with the old version of CHAOS by running pagerank on rmat28 with 8 partitions. We expect to see an increase of barrier time for the gather phase in the new version and a decrease in the scatter phase (as the new partitioning mode implies balanced partitions during scatter).
 
-Results: 49.27s/(scatter barrier time new/old), 7.03s/(gather barrier time new/old), 2s/(init barrier time new/old), 0.1s/(shut_down barrier time new/old), 36.75s/(other barrier time new/old)
+Results: 634.8s(scatter time new/old), 351.7s(gather time new/old), 49.27s/(scatter barrier time new/old), 7.03s/(gather barrier time new/old), 2s/(init barrier time new/old), 0.1s/(shut_down barrier time new/old), 36.75s/(other barrier time new/old)
 
 
 
