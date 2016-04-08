@@ -26,6 +26,8 @@ We activate the work stealing during gather phase (if too difficult to implement
 
 2. what could be the impact of vertex stripping?
 
+3. Dont forget to remove barriers for state load and state store for benchmarks
+
 **Ideas:**
 
 **1.** 
