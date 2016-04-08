@@ -1,0 +1,9 @@
+We conclude that the main causes of our load unbalance are:
+
+1.
+Due to very different vertex sets the state load and state store take very different times on different machines (the last one has barrier time 0 as it has the biggest vertex set).
+
+2.
+While each scatter the map_offset function is called which implies a super_partition binary search. Because the number of edges on each machine is the same this function is not called a different number of times on different machines. In this case the unbalance comes from the fact that some machines (ex machine 4) finds its super_partitions 3 times faster than others (ex machine 7). This can be also observed as a big barrier time for machine 4 (as it finishes faster).
+
+The solution here would be to cache the super_partition id for each scatter phase, such that offset will occur big cost only once per scatter phase and not at each vertex.
