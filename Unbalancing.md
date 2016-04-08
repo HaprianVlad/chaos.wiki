@@ -20,13 +20,6 @@ We expect to see an increase of barrier time for the gather phase in the new ver
 **3.**
 We activate the work stealing during gather phase (if too difficult to implement we might take in account using old partitions during gather with work stealing on) 
 
-**Questions:**
-
-1. Why first gather and then scatter?
-
-2. what could be the impact of vertex stripping?
-
-3. Dont forget to remove barriers for state load and state store for benchmarks
 
 **Ideas:**
 
@@ -40,8 +33,8 @@ We think there could another reason for the imbalance which follows the intuitio
 
 **Solutions:** 
 
-1. trying to make the partition search faster will definitively improve the barrier time but we will still have some unbalancing between machines (due to unbalancing during gather phase and due to different super_partition search times (this will still be present even with a very fast algorithm but less accentuated)).
+1. trying to make the partition search faster will definitively improve the barrier time but we will still have some unbalancing between machines (due to unbalancing during gather phase and due to different super_partition search times (this will still be present even with a very fast algorithm but less accentuated)). (done by caching)
 
-2. We also should take a closer look about what might cause the "other" barrier time (*), as this time does not appear in the old scheme.
+2. We also should take a closer look about what might cause the "other" barrier time (*), as this time does not appear in the old scheme. (done by splitting it).
 
 3. The case when we have 32 partitions faster might also be explained by the unbalanced vertex sets as we might get them more balanced when we have 32 partitions than when we have 8.
