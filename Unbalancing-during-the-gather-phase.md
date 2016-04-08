@@ -28,7 +28,13 @@ We activate the work stealing during gather phase (if too difficult to implement
 
 **Ideas:**
 
+**1.** 
 The big barrier time during scatter might be explained by the fact that super partitions have different vertex set sizes, so the binary search of super partitions takes different times for different super partitions. We know that in rmat28 the node degrees are decreasing with the increase of the vertex id. This makes the new partitioning scheme two have very unbalanced vertex sets as follows: (SP0: 1.124.841, SP1: 6.143.288, SP2: 10.764.528, SP3: 19.716.104, SP4: 31.460.168, SP5: 48.239.777, SP6: 34.136.351, SP7: 116.850.399). Notice that the vertex set of the last super partitions is the biggest one. Taking a look at the distribution of the barrier time between machines we observe that the last machine has always almost 0 barrier time (as it needs to search the correspondent super partition for much more vertices than the others). This gives us strong evidence that the unbalanced vertex sets and the binary search time needed for a super partition is the cause of high barrier times.
+
+**2.**
+Since we are doing binary search *over intervals and not inside intervals*, the size of the intervals should not matter. Also, by construction, we expect to look up the same number of keys (i.e. edge source identifier) per partition regardless of the vertex interval that it spans. The worst-case complexity (i.e. log(n) comparisons) is always hit for specific partitions (e.g., the last partition) and that this is causing the imbalance but  still don’t this should not have an impact.
+
+We think there could another reason for the imbalance which follows the intuition about vertex interval sizes. There is a 100x difference between the largest and the smallest. This is definitely bound to be a problem for reading in and writing out vertex state. We strongly suspect that the “other barrier time” is actually the writing out of vertex state (it’s a function called state_store) as this time + the gather barrier time is roughly equal to the scatter barrier time (where, leaving aside other possible explanations, the only possible cause of imbalance left is reading in vertex state).
 
 **Solutions:** 
 
