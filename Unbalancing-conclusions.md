@@ -5,7 +5,7 @@ Due to very different vertex sets the state load and state store take very diffe
 
 I would suggest to try to optimize the case of one partition per machine by having the vertex state loaded only once at the beginning and stored at the end of the algorithm and not after each scatter-gather phase. This should turn in a decrease of the state load/store barrier time. Notice that implementing this will make a huge mess if we try to activate work stealing, but one thing at the time.
 
-Results of this optimization:
+Results of this optimization: to be interpreted
 
 
 2.
