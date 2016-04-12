@@ -3,7 +3,8 @@ The new partitioning trade-off consists in creating partitions of same edge-set 
 We run pagerank on RMAT28 with 1 partition per machine and optimized state-store and state-load (state load is done only once at the beginning and state store only once at the end).
 
 Results:
-1. Scatter phase:
+
+**1.** Scatter phase:
 
 a) average barrier time: 20.87 / 9.92  s (with / without trade-off)
 
@@ -13,11 +14,11 @@ b) total time: 566 / 609  s (with / without trade-off)
 
 Notice that scatter is faster in the trade-off version. This is a the reverse of what I would have expected.
 
-2. Gather phase:
+**2.** Gather phase:
 
 a) average barrier time: 3.91 / 1.74  s (with / without trade-off)
 
 b) total time: 243.87 / 247 s (with / without trade-off)
 
-3. Total time: 920 / 980  s (with / without trade-off)
+**3.** Total time: 920 / 980  s (with / without trade-off)
 
