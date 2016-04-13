@@ -56,3 +56,21 @@ a) average barrier time: 3.64  s
 b) total time: 240 s 
 
 **3. Total time:** 918  s 
+
+## Exeriment 4: alpha = 0.3
+
+Results:
+
+**1. Scatter phase:**
+
+a) average barrier time: 54.20 s 
+
+b) total time: 565  s 
+
+**2. Gather phase:**
+
+a) average barrier time: 9.27 s 
+
+b) total time: 242 s 
+
+**3. Total time:** 914  s 
