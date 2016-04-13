@@ -9,7 +9,7 @@ a) average barrier time: 9.92  s
 
 b) total time: 609  s 
 
-**2. Gather phase: **
+**2. Gather phase:**
 
 a) average barrier time: 1.74  s 
 
@@ -49,7 +49,7 @@ a) average barrier time: xxx  s
 
 b) total time: xxx  s 
 
-**2. Gather phase: **
+**2. Gather phase:**
 
 a) average barrier time: xxx  s 
 
