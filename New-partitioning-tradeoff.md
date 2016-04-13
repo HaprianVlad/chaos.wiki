@@ -3,24 +3,25 @@ The new partitioning trade-off consists in creating partitions of same alpha * e
 We run pagerank on RMAT28 with 1 partition per machine and optimized state-store and state-load (state load is done only once at the beginning and state store only once at the end).
 ## Exeriment 1: alpha = 1 
 
+**1. Scatter phase:**
+
 a) average barrier time: 9.92  s 
 
 b) total time: 609  s 
 
-**2.** Gather phase:
+**2. Gather phase: **
 
 a) average barrier time: 1.74  s 
 
 b) total time: 247 s 
 
-**3.** Total time: 980  s 
+**3. Total time:** 980  s 
 
 ## Exeriment 2: alpha = 0.5
 
-
 Results:
 
-**1.** Scatter phase:
+**1. Scatter phase:**
 
 a) average barrier time: 20.87s 
 
@@ -30,12 +31,28 @@ b) total time: 566
 
 Notice that scatter is faster in the trade-off version. This is a the reverse of what I would have expected.
 
-**2.** Gather phase:
+**2. Gather phase:**
 
 a) average barrier time: 3.91 
 
 b) total time: 243.87
 
-**3.** Total time: 920 
+**3. Total time:** 920 
 
-## Exeriment 1: alpha = 0.4
+## Exeriment 3: alpha = 0.4
+
+Results:
+
+**1. Scatter phase:**
+
+a) average barrier time: xxx  s 
+
+b) total time: xxx  s 
+
+**2. Gather phase: **
+
+a) average barrier time: xxx  s 
+
+b) total time: xxx s 
+
+**3. Total time:** xxx  s 
