@@ -82,14 +82,14 @@ Results:
 
 **1. Scatter phase:**
 
-a) average barrier time: x s 
+a) average barrier time: 54.37 s 
 
-b) total time: x  s 
+b) total time: 561  s 
 
 **2. Gather phase:**
 
-a) average barrier time: x s 
+a) average barrier time: 11.125 s 
 
-b) total time: x s 
+b) total time: 231 s 
 
-**3. Total time:** x  s 
+**3. Total time:** 898  s 
