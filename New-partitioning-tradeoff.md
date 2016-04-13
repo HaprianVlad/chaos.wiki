@@ -1,6 +1,8 @@
-The new partitioning trade-off consists in creating partitions of same edge-set + vertex-set size. This will create better balanced vertex sets and worse balanced edge sets.
+The new partitioning trade-off consists in creating partitions of same alpha * edge-set + (1- alpha) *vertex-set size. This will create better balanced vertex sets and worse balanced edge sets.
 
 We run pagerank on RMAT28 with 1 partition per machine and optimized state-store and state-load (state load is done only once at the beginning and state store only once at the end).
+
+## Exeriment 1: alpha = 0.5
 
 Results:
 
@@ -22,3 +24,4 @@ b) total time: 243.87 / 247 s (with / without trade-off)
 
 **3.** Total time: 920 / 980  s (with / without trade-off)
 
+## Exeriment 2: alpha = 0.4
