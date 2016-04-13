@@ -71,6 +71,11 @@ b) total time: 565  s
 
 a) average barrier time: 9.27 s 
 
+b) total time: 242 s 
+
+**3. Total time:** 914  s 
+
+
 ## Exeriment 5: alpha = 0.2
 
 Results:
@@ -88,6 +93,3 @@ a) average barrier time: x s
 b) total time: x s 
 
 **3. Total time:** x  s 
-b) total time: 242 s 
-
-**3. Total time:** 914  s 
