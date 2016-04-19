@@ -18,4 +18,6 @@ PAGERANK
 
 BFS: things are a little bit in the reverse way. but still a very good load balance.
 
+Think about things that change between BFS and Pagerank...
+
 The main problem now remains I/O... (total running time when edges are not striped is around 100 s bigger, even load balance is good...) 
