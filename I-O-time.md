@@ -4,6 +4,8 @@ In the case when we partition for same edge set + vertex set size, the load unba
 
 New version:
 
+PAGERANK
+
 1. Incresased write time and slighly decreased read time.
 
 2. Decreased I/O time.
@@ -13,5 +15,7 @@ New version:
 4. Faster gather and slower scatter.
 
 5. Very small unbalancing (this is good)
+
+BFS: things are a little bit in the reverse way. but still a very good load balance.
 
 The main problem now remains I/O... (total running time when edges are not striped is around 100 s bigger, even load balance is good...) 
