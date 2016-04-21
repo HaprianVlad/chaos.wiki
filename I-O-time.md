@@ -21,3 +21,10 @@ BFS:
 The main problem now remains I/O... (total running time when edges are not striped is around 100 s bigger, even load balance is good...) 
 
 We notice that the problem when edges are local is the fact that updates need to be written on remote machines so the write time increases due to the fact that when edges are local batch IO is off. Thus we try to stripe the updates and read/write them using batch IO.
+
+
+We run PAGERANK and BFS on RMAT28. In both cases we achieved a very good load  balancing between machines for scatter+gather phases. However the total running time didn't decrease in comparison with the version were edges are striped. 
+
+For pagerank
+
+The main reason about this is that when edges are local, updates need to be written locally on different machines and this translates in a bad utilisation of disks (around 150s increased write time, and 100s slower scatter, but faster gather). Thus we changed the code such that edges are local but updates are stripped. This solved the problem of write time (scatter is faster with 100s) but increased the read time and gather is slower with 100s. So it seems that having edges locally is very good for the gather phase (the gather phase is around 100s faster in the case where edges and updates are written locally than the case when either edges or updates are stripped). On the other hand having edges stripped or only updates stripped improves with 100s the scatter phase. 
