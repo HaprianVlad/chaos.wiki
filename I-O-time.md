@@ -18,6 +18,6 @@ PAGERANK
 
 BFS: 
 
-
-
 The main problem now remains I/O... (total running time when edges are not striped is around 100 s bigger, even load balance is good...) 
+
+We notice that the problem when edges are local is the fact that updates need to be written on remote machines so the write time increases due to the fact that when edges are local batch IO is off. Thus we try to stripe the updates and read/write them using batch IO.
